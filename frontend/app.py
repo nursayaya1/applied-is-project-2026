@@ -7,8 +7,7 @@ import streamlit as st
 
 API_URL = os.getenv("BACKEND_URL", os.getenv("API_URL", "http://127.0.0.1:8000")).rstrip("/")
 st.set_page_config(page_title="Ветеринарлық клиника", page_icon="🐾", layout="wide")
-st.title("🐾 Ветеринарлық клиника")
-st.caption("Қабылдауларды есепке алу")
+
 
 
 def api(method, path, **kwargs):
@@ -24,11 +23,11 @@ def api(method, path, **kwargs):
             elif response.status_code == 403:
                 message = "Бұл әрекетке әкімші рөлі қажет."
             elif response.status_code == 409:
-                message = "Бұл уақыт бос емес немесе жазба басқа мәліметтермен байланысты."
+                message = "Бұл логин тіркелген. Басқа логин таңдаңыз." if path == "auth/register" else "Бұл уақыт бос емес немесе жазба басқа мәліметтермен байланысты."
             elif response.status_code == 404:
                 message = "Жазба табылмады. Тізімді жаңартыңыз."
             elif response.status_code == 422:
-                message = "Енгізілген мәліметтерді тексеріңіз: міндетті өрістер бос болмауы тиіс."
+                message = "Логин мен құпиясөзді төменде көрсетілген талаптарға сай енгізіңіз." if path == "auth/register" else "Енгізілген мәліметтерді тексеріңіз: міндетті өрістер бос болмауы тиіс."
             else:
                 message = "Сұранысты орындау мүмкін болмады. Кейінірек қайталаңыз."
             st.error(message)
@@ -75,17 +74,45 @@ def delete_panel(path, rows, labels):
 
 
 if not st.session_state.get("access_token"):
-    st.subheader("Жүйеге кіру")
-    with st.form("login", clear_on_submit=True):
-        username = st.text_input("Логин", key="login_username", max_chars=64)
-        password = st.text_input("Құпиясөз", type="password", key="login_password", max_chars=256)
-        if st.form_submit_button("Кіру"):
-            result = api("POST", "auth/login", json={"username": username, "password": password})
-            if result is not None:
-                st.session_state["access_token"] = result["access_token"]
-                st.session_state["user"] = result["user"]
-                st.rerun()
+    st.markdown("""<style>
+.stApp {background:#f3f8f6;}
+.stMainBlockContainer {max-width:560px;padding-top:4rem;}
+h1,h2,h3 {color:#194b42;}
+div[data-testid="stForm"] {background:white;border:1px solid #dce8e4;border-radius:20px;padding:24px;}
+button[kind="primary"] {background:#197567;border-color:#197567;}
+</style><div style="text-align:center;margin-bottom:24px"><div style="font-size:40px">🐾</div>
+<h1 style="font-size:30px">Ветеринарлық клиника</h1>
+<p style="color:#648078">Жануарларға қамқорлық — бір жерден</p></div>""", unsafe_allow_html=True)
+    login_tab, register_tab = st.tabs(["Кіру", "Тіркелу"])
+    with login_tab:
+        st.subheader("Қош келдіңіз!")
+        with st.form("login", clear_on_submit=True):
+            username = st.text_input("Логин", key="login_username", max_chars=64)
+            password = st.text_input("Құпиясөз", type="password", key="login_password", max_chars=256)
+            if st.form_submit_button("Кіру", type="primary", width="stretch"):
+                result = api("POST", "auth/login", json={"username": username, "password": password})
+                if result is not None:
+                    st.session_state["access_token"] = result["access_token"]
+                    st.session_state["user"] = result["user"]
+                    st.rerun()
+    with register_tab:
+        with st.form("register", clear_on_submit=True):
+            st.subheader("Аккаунт ашу")
+            st.caption("Жаңа аккаунт мәліметтерді қарауға мүмкіндік береді.")
+            name = st.text_input("Логин", key="register_username", max_chars=64)
+            st.caption("Логин: 3–64 латын әрпі, сан, нүкте, сызықша немесе астын сызу.")
+            secret = st.text_input("Құпиясөз", type="password", key="register_password", max_chars=256)
+            st.caption("Кемінде 12 таңба: үлкен/кіші латын әрпі, сан және арнайы таңба.")
+            repeat = st.text_input("Құпиясөзді қайталаңыз", type="password", key="register_confirmation", max_chars=256)
+            if st.form_submit_button("Тіркелу", type="primary", width="stretch"):
+                if secret != repeat:
+                    st.error("Құпиясөздер сәйкес келмейді.")
+                elif api("POST", "auth/register", json={"username": name, "password": secret}) is not None:
+                    st.success("Аккаунт ашылды! «Кіру» бөлімінен жүйеге кіріңіз.")
     st.stop()
+
+st.title("🐾 Ветеринарлық клиника")
+st.caption("Қабылдауларды есепке алу")
 
 can_edit = st.session_state.get("user", {}).get("role") == "admin"
 with st.sidebar:

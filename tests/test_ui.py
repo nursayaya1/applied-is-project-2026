@@ -116,13 +116,13 @@ def test_ui_login_and_logout(connected_ui, credentials):
     del page.session_state["access_token"]
     del page.session_state["user"]
     page.run()
-    assert not page.tabs
+    assert len(page.tabs) == 2
     page.text_input(key="login_username").input(credentials["username"])
     page.text_input(key="login_password").input(credentials["password"])
     element(page.button, "Кіру").click().run()
     assert len(page.tabs) == 4 and not page.exception
     page.button(key="logout").click().run()
-    assert not page.tabs and not page.exception
+    assert len(page.tabs) == 2 and not page.exception
     assert page.text_input(key="login_password").value == ""
 
 
@@ -142,5 +142,18 @@ def test_ui_invalid_login(connected_ui):
     page.text_input(key="login_username").input("missing")
     page.text_input(key="login_password").input("incorrect")
     element(page.button, "Кіру").click().run()
-    assert page.error and not page.exception and not page.tabs
+    assert page.error and not page.exception and len(page.tabs) == 2
 
+
+
+def test_ui_registration(connected_ui):
+    page, calls = connected_ui
+    del page.session_state["access_token"]
+    del page.session_state["user"]
+    page.run()
+    page.text_input(key="register_username").input("new_ui_reader")
+    page.text_input(key="register_password").input("StrongPassword123!")
+    page.text_input(key="register_confirmation").input("StrongPassword123!")
+    element(page.button, "Тіркелу").click().run()
+    assert page.success and not page.exception
+    assert any(path == "/api/auth/register" for _, path, _ in calls)
