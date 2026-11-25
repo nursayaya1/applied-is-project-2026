@@ -37,6 +37,7 @@ def element(elements, label):
 
 def test_ui_create_search_and_delete(connected_ui, client):
     page, calls = connected_ui
+    page.session_state["navigation"] = "Иелері"
     page.run()
     element(page.text_input, "Иесінің аты-жөні").input("Жаңа иесі")
     element(page.text_input, "Телефон нөмірі").input("+7 700 000 00 01")
@@ -57,6 +58,7 @@ def test_ui_blocks_related_owner_delete(connected_ui, client):
     owner = client.post("/api/owners", json={"name": "Иесі", "phone": "test"}).json()
     client.post("/api/pets", json={"name": "Марғау", "species": "Мысық", "age_years": 2, "owner_id": owner["id"]})
     page, _ = connected_ui
+    page.session_state["navigation"] = "Иелері"
     page.run()
     page.checkbox(key=f"confirm_owners_{owner['id']}").check().run()
     page.button(key="delete_owners").click().run()
@@ -105,10 +107,10 @@ def test_populated_clinic_ui(monkeypatch):
     assert not page.exception
     assert not page.error
     assert [m.value for m in page.metric] == ["1", "1", "1", "1"]
-    assert len(page.tabs) == 4
-    assert len(page.date_input) == 1
-    assert len(page.time_input) == 1
-    assert any("Марғау" in str(frame.value) for frame in page.dataframe)
+    page.radio(key="navigation").set_value("Қабылдаулар").run()
+    assert len(page.date_input) >= 1
+    assert len(page.time_input) >= 1
+    assert any("Марғау" in str(frame.value.to_dict()) for frame in page.dataframe)
 
 
 def test_ui_login_and_logout(connected_ui, credentials):
@@ -120,7 +122,7 @@ def test_ui_login_and_logout(connected_ui, credentials):
     page.text_input(key="login_username").input(credentials["username"])
     page.text_input(key="login_password").input(credentials["password"])
     element(page.button, "Кіру").click().run()
-    assert len(page.tabs) == 4 and not page.exception
+    assert page.radio(key="navigation").value == "Басты бет" and not page.exception
     page.button(key="logout").click().run()
     assert len(page.tabs) == 2 and not page.exception
     assert page.text_input(key="login_password").value == ""
@@ -129,6 +131,7 @@ def test_ui_login_and_logout(connected_ui, credentials):
 def test_ui_viewer_cannot_edit(connected_ui):
     page, _ = connected_ui
     page.session_state["user"] = {"username": "viewer", "role": "viewer"}
+    page.session_state["navigation"] = "Иелері"
     page.run()
     assert element(page.button, "Иесін қосу").disabled
     assert not any(button.key == "delete_owners" for button in page.button)
@@ -157,3 +160,20 @@ def test_ui_registration(connected_ui):
     element(page.button, "Тіркелу").click().run()
     assert page.success and not page.exception
     assert any(path == "/api/auth/register" for _, path, _ in calls)
+
+
+def test_owner_sort_edit_and_export(connected_ui, client):
+    client.post("/api/owners", json={"name": "Zara", "phone": "123"})
+    client.post("/api/owners", json={"name": "Anna", "phone": "456"})
+    page, _ = connected_ui
+    page.session_state["navigation"] = "Иелері"
+    page.run()
+    page.selectbox(key="sort_owners").select("Аты бойынша А–Я").run()
+    assert list(page.dataframe[0].value["Аты-жөні"]) == ["Anna", "Zara"]
+    element(page.text_input, "Аты-жөні / атауы").input("Changed")
+    element(page.button, "Өзгерістерді сақтау").click().run()
+    assert page.success and not page.exception
+    assert any(r["name"] == "Changed" for r in client.get("/api/owners").json())
+    assert len(page.get("download_button")) == 1
+    page.radio(key="navigation").set_value("Анықтама").run()
+    assert not page.exception

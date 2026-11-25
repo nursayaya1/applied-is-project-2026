@@ -16,7 +16,7 @@ def main():
         page.session_state["user"] = {"username": "load_admin", "role": "admin"}
         page.run()
         assert not page.exception and not page.error
-        assert len(page.tabs) == 4 and len(page.metric) == 4
+        assert page.radio(key="navigation").value == "Басты бет" and len(page.metric) == 4
         ui = subprocess.Popen([sys.executable, "-m", "streamlit", "run", "frontend/app.py",
                                "--server.port", "18501", "--server.address", "127.0.0.1",
                                "--server.headless", "true", "--browser.gatherUsageStats", "false"], cwd=ROOT)
