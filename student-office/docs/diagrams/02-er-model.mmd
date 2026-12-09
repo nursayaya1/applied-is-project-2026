@@ -1,0 +1,54 @@
+erDiagram
+      users ||--o{ applications : owner_id
+      users ||--o{ reviews : reviewer_id
+      users ||--o{ orders : issued_by
+      users ||--o{ audit_events : user_id
+      users ||--o| owner_setup : user_id
+      applications ||--o| reviews : application_id
+      applications ||--o| orders : application_id
+      applications ||--o{ audit_events : application_id
+      users {
+        string id PK
+        string email
+        string name
+        string role
+        string profile_JSON
+        string created_at
+      }
+      applications {
+        string id PK
+        string owner_id FK
+        string number UK
+        string status
+        string payload_JSON
+        int version
+        string last_event
+        string created_at
+        string updated_at
+      }
+      reviews {
+        string application_id PK,FK
+        string reviewer_id FK
+        string payload_JSON
+        string updated_at
+      }
+      orders {
+        string id PK
+        string application_id FK,UK
+        string number UK
+        string payload_JSON
+        string issued_by FK
+        string created_at
+      }
+      audit_events {
+        string id PK
+        string application_id FK
+        string user_id FK
+        string action
+        string created_at
+      }
+      owner_setup {
+        int id PK
+        string user_id FK
+        string claimed_at
+      }

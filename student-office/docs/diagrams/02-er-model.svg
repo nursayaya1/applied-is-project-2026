@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1400" viewBox="0 0 1800 1400"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Деректер қорының ER-моделі</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Негізгі кестелер, кілттер және жазбалар арасындағы байланыстар</text>
+<polyline points="60,143 1740,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<polyline points="480,360 660,360" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="660,360 648.7416697508023,366.5 648.7416697508023,353.5" fill="#3979AC"/>
+<rect x="537.25" y="317" width="65.5" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="570" y="338.86" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">1 : N</text>
+<polyline points="1060,534 1060,750 1510,750 1510,835" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1510,835 1503.5,823.7416697508023 1516.5,823.7416697508023" fill="#3979AC"/>
+<rect x="1210.25" y="712" width="139.5" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1280" y="733.86" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">0..1 бұйрық</text>
+<polyline points="1110,390 1300,390" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1300,390 1288.7416697508022,396.5 1288.7416697508022,383.5" fill="#3979AC"/>
+<rect x="1135.0" y="347" width="140.0" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1205" y="368.86" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">0..1 тексеру</text>
+<polyline points="885,534 885,835" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="885,835 878.5,823.7416697508023 891.5,823.7416697508023" fill="#3979AC"/>
+<rect x="852.25" y="667" width="65.5" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="885" y="688.86" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">1 : N</text>
+<polyline points="265,496 265,835" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="265,835 258.5,823.7416697508023 271.5,823.7416697508023" fill="#3979AC"/>
+<rect x="199.75" y="647" width="130.5" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="265" y="668.86" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">0..1 баптау</text>
+<polyline points="460,220 460,170 1720,170 1720,230" fill="none" stroke="#2F968E" stroke-width="2"/>
+<polygon points="1720,230 1713.5,218.7416697508023 1726.5,218.7416697508023" fill="#2F968E"/>
+<rect x="999.0" y="147" width="232.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1115" y="168.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">reviewer_id → users.id</text>
+<polyline points="480,465 570,465 570,1300 1510,1300 1510,1149" fill="none" stroke="#2F968E" stroke-width="2"/>
+<polygon points="1510,1149 1516.5,1160.2583302491978 1503.5,1160.2583302491978" fill="#2F968E"/>
+<rect x="911.5" y="1265" width="217.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1020" y="1286.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">issued_by → users.id</text>
+<polyline points="570,1030 660,1030" fill="none" stroke="#2F968E" stroke-width="2"/>
+<polygon points="660,1030 648.7416697508023,1036.5 648.7416697508023,1023.5" fill="#2F968E"/>
+<rect x="526.75" y="1167" width="86.5" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="570" y="1188.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">user_id</text>
+<rect x="50" y="220" width="430" height="276" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="51" y="221" width="428" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="70" y="256.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">users — пайдаланушылар</text>
+<text x="70" y="315.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">id  PK</text>
+<text x="70" y="353.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">email, name</text>
+<text x="70" y="391.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">role: student / staff</text>
+<text x="70" y="429.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">profile  JSON</text>
+<text x="70" y="467.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">created_at</text>
+<rect x="660" y="220" width="450" height="314" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="661" y="221" width="448" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="680" y="256.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">applications — өтініштер</text>
+<text x="680" y="315.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">id  PK</text>
+<text x="680" y="353.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">owner_id  FK → users</text>
+<text x="680" y="391.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">number  UNIQUE</text>
+<text x="680" y="429.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">status, payload JSON</text>
+<text x="680" y="467.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">version, last_event</text>
+<text x="680" y="505.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">created_at, updated_at</text>
+<rect x="1300" y="230" width="450" height="238" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1301" y="231" width="448" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="1320" y="266.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">reviews — тексерулер</text>
+<text x="1320" y="325.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">application_id  PK, FK</text>
+<text x="1320" y="363.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">reviewer_id  FK → users</text>
+<text x="1320" y="401.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">payload  JSON</text>
+<text x="1320" y="439.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">updated_at</text>
+<rect x="50" y="835" width="430" height="200" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="51" y="836" width="428" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="70" y="871.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">owner_setup — баптау</text>
+<text x="70" y="930.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">id  PK, тек 1 мәні</text>
+<text x="70" y="968.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">user_id  FK → users</text>
+<text x="70" y="1006.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">claimed_at</text>
+<rect x="660" y="835" width="450" height="276" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="661" y="836" width="448" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="680" y="871.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">audit_events — тарих</text>
+<text x="680" y="930.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">id  PK</text>
+<text x="680" y="968.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">application_id  FK</text>
+<text x="680" y="1006.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">user_id  FK → users</text>
+<text x="680" y="1044.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">action</text>
+<text x="680" y="1082.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">created_at</text>
+<rect x="1300" y="835" width="450" height="314" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1301" y="836" width="448" height="59" rx="17" fill="#EDF4FB" stroke="#EDF4FB" stroke-width="1"/>
+<text x="1320" y="871.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">orders — бұйрықтар</text>
+<text x="1320" y="930.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">id  PK</text>
+<text x="1320" y="968.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">application_id  FK, UNIQUE</text>
+<text x="1320" y="1006.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">number  UNIQUE</text>
+<text x="1320" y="1044.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">payload  JSON</text>
+<text x="1320" y="1082.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">issued_by  FK → users</text>
+<text x="1320" y="1120.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">created_at</text>
+<text x="65" y="1234.68" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">PK — бастапқы кілт</text>
+<text x="65" y="1267.0800000000002" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">FK — сыртқы кілт</text>
+<text x="65" y="1299.48" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">UNIQUE — қайталанбайды</text>
+<text x="60" y="1369.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

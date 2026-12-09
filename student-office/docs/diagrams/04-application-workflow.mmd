@@ -1,0 +1,12 @@
+stateDiagram-v2
+      [*] --> new: Өтінішті тіркеу
+      new --> review: Құжат пен академиялық айырманы тексеру
+      review --> approved: Құжат толық; айырма болса жоспар келісілген
+      approved --> completed: Бұйрық жобасын рәсімдеу
+      new --> rejected: Қабылдамау себебі
+      review --> rejected: Қабылдамау себебі
+      state "Жаңа" as new
+      state "Тексерілуде" as review
+      state "Мақұлданды" as approved
+      state "Рәсімделді" as completed
+      state "Қабылданбады" as rejected

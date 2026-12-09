@@ -1,0 +1,30 @@
+-- Preserve existing applications. Their details are completed explicitly by a specialist.
+IF OBJECT_ID('dbo.ApplicationDetails','U') IS NULL
+CREATE TABLE dbo.ApplicationDetails (
+ ApplicationID int NOT NULL PRIMARY KEY REFERENCES dbo.Application(ApplicationID),
+ StudentName nvarchar(101) NOT NULL,
+ StudentIIN nvarchar(12) NOT NULL,
+ StudentBirthDate date NOT NULL,
+ StudentPhone nvarchar(20) NOT NULL,
+ StudentEmail nvarchar(100) NULL,
+ StudentAddress nvarchar(250) NOT NULL,
+ RecipientUniversity nvarchar(200) NOT NULL,
+ RecipientPosition nvarchar(100) NOT NULL,
+ RecipientName nvarchar(100) NOT NULL,
+ SourceUniversity nvarchar(200) NOT NULL,
+ SourceFaculty nvarchar(150) NOT NULL,
+ SourceSpecialty nvarchar(150) NOT NULL,
+ SourceCourse tinyint NOT NULL CHECK (SourceCourse BETWEEN 1 AND 6),
+ SourceGroup nvarchar(50) NOT NULL,
+ TargetUniversity nvarchar(200) NOT NULL,
+ TargetFaculty nvarchar(150) NOT NULL,
+ TargetSpecialty nvarchar(150) NOT NULL,
+ TargetCourse tinyint NOT NULL CHECK (TargetCourse BETWEEN 1 AND 6),
+ TargetGroup nvarchar(50) NULL,
+ StudyLanguage nvarchar(30) NOT NULL,
+ FundingType nvarchar(30) NOT NULL,
+ PreviousOrderNumber nvarchar(50) NULL,
+ PreviousOrderDate date NULL,
+ ExpulsionReason nvarchar(500) NULL,
+ Attachments nvarchar(1500) NULL
+);

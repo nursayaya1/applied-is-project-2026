@@ -1,0 +1,9 @@
+flowchart TB
+      A["Android: студент кабинеті"] -->|HTTPS| AUTH["Sites + ChatGPT identity"]
+      B["Ноутбук: маман кабинеті"] -->|HTTPS| AUTH
+      AUTH --> API["Cloudflare Worker API: рөл, иелік, тексеру"]
+      API --> DB[("Ортақ D1 деректер қоры")]
+      subgraph LEGACY["Бөлек сақталған жергілікті нұсқа — legacy/"]
+        WF["C# Windows Forms"] --> SQL[("SQL Server")]
+        WEB["Браузер + Node.js HTTP"] --> CORE["C# Core"] --> SQL
+      end

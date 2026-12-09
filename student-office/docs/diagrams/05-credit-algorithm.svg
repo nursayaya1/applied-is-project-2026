@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Академиялық айырманы есептеу</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Оқу жоспарының пәндері маман тексеруінен кейін сақталады</text>
+<polyline points="60,143 1540,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="380" y="180" width="840" height="125" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="381" y="181" width="7" height="123" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="404" y="223.42" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" text-anchor="start">Пәндер тізімін енгізу</text>
+<text x="404" y="264.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Пән коды, атауы, талап етілетін және танылған кредит</text>
+<polyline points="800,305 800,360" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="800,360 793.5,348.7416697508023 806.5,348.7416697508023" fill="#3979AC"/>
+<polygon points="800.0,360 1070,455.0 800.0,550 530,455.0" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="800.0" y="441.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Енгізу шарттары</text>
+<text x="800.0" y="477.59" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">орындалған ба?</text>
+<rect x="60" y="350" width="370" height="225" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="61" y="351" width="7" height="223" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="84" y="390.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Тексеру ережелері</text>
+<text x="84" y="433.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Пән кодтары қайталанбайды.</text>
+<text x="84" y="467.28000000000003" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Кредиттер — бүтін сан.</text>
+<text x="84" y="500.88" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">0 ≤ танылған ≤ талап.</text>
+<text x="84" y="534.4799999999999" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">1 ≤ талап ≤ 30.</text>
+<rect x="1170" y="375" width="360" height="160" rx="18" fill="#FDEDEF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1171" y="376" width="7" height="158" rx="3" fill="#B8646B" stroke="#B8646B" stroke-width="1"/>
+<text x="1194" y="414.32" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start">Қате туралы хабар</text>
+<text x="1194" y="458.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Қате жолды түзету</text>
+<text x="1194" y="492.28000000000003" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Сақтау орындалмайды</text>
+<polyline points="1070,455 1170,455" fill="none" stroke="#B8646B" stroke-width="3"/>
+<polygon points="1170,455 1158.7416697508022,461.5 1158.7416697508022,448.5" fill="#B8646B"/>
+<rect x="1088.0" y="407" width="64.0" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1120" y="428.86" fill="#B8646B" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">Жоқ</text>
+<polyline points="800,550 800,615" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="800,615 793.5,603.7416697508023 806.5,603.7416697508023" fill="#2F968E"/>
+<rect x="811.5" y="564" width="47.0" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="835" y="585.86" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">Иә</text>
+<rect x="380" y="615" width="840" height="140" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="381" y="616" width="7" height="138" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="404" y="656.78" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" text-anchor="start">Әр пәннің өтелмеген кредитін есептеу</text>
+<text x="404" y="702.78" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="400" text-anchor="start">Айырмаᵢ = max(талап етілетінᵢ − танылғанᵢ, 0)</text>
+<polyline points="800,755 800,805" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="800,805 793.5,793.7416697508023 806.5,793.7416697508023" fill="#3979AC"/>
+<rect x="380" y="805" width="840" height="120" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="381" y="806" width="7" height="118" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="404" y="846.78" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" text-anchor="start">Жиынтық академиялық айырма</text>
+<text x="404" y="892.78" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="400" text-anchor="start">D = Σ Айырмаᵢ</text>
+<polyline points="800,925 800,975" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="800,975 793.5,963.7416697508023 806.5,963.7416697508023" fill="#3979AC"/>
+<polygon points="800.0,975 1030,1055.0 800.0,1135 570,1055.0" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="800.0" y="1059.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">D &gt; 0 ма?</text>
+<polyline points="570,1055 345,1055 345,1170" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="345,1170 338.5,1158.7416697508022 351.5,1158.7416697508022" fill="#2F968E"/>
+<rect x="408.0" y="1012" width="64.0" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="440" y="1033.86" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">Жоқ</text>
+<polyline points="1030,1055 1260,1055 1260,1170" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1260,1170 1253.5,1158.7416697508022 1266.5,1158.7416697508022" fill="#3979AC"/>
+<rect x="1111.5" y="1012" width="47.0" height="38" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1135" y="1033.86" fill="#3979AC" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" text-anchor="middle">Иә</text>
+<rect x="90" y="1170" width="600" height="62" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<text x="390" y="1206.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Академиялық айырма жоқ</text>
+<rect x="930" y="1170" width="600" height="62" rx="18" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="1230" y="1206.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Айырманы өтеу жоспарын келісу</text>
+<text x="60" y="1269.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

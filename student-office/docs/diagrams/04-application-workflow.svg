@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Өтініштің өмірлік циклі</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Әр мәртебе өзгерісі авторымен және уақытымен тарихқа жазылады</text>
+<polyline points="60,143 1540,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="60" y="245" width="310" height="140" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="61" y="246" width="7" height="138" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="84" y="287.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Жаңа</text>
+<text x="84" y="328.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">new</text>
+<rect x="450" y="245" width="310" height="140" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="451" y="246" width="7" height="138" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="474" y="287.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Тексерілуде</text>
+<text x="474" y="328.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">review</text>
+<rect x="840" y="245" width="310" height="140" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="841" y="246" width="7" height="138" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="864" y="287.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Мақұлданды</text>
+<text x="864" y="328.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">approved</text>
+<rect x="1230" y="245" width="310" height="140" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1231" y="246" width="7" height="138" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="1254" y="287.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Рәсімделді</text>
+<text x="1254" y="328.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">completed</text>
+<polyline points="370,315 450,315" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="450,315 438.7416697508023,321.5 438.7416697508023,308.5" fill="#3979AC"/>
+<polyline points="760,315 840,315" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="840,315 828.7416697508023,321.5 828.7416697508023,308.5" fill="#3979AC"/>
+<polyline points="1150,315 1230,315" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1230,315 1218.7416697508022,321.5 1218.7416697508022,308.5" fill="#3979AC"/>
+<rect x="361.25" y="202" width="97.5" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="410" y="223.04" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Тексеру</text>
+<rect x="755.5" y="202" width="89.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="800" y="223.04" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Шешім</text>
+<rect x="1143.0" y="202" width="94.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1190" y="223.04" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Бұйрық</text>
+<polyline points="215,385 215,600 800,600 800,675" fill="none" stroke="#B8646B" stroke-width="3"/>
+<polygon points="800,675 793.5,663.7416697508023 806.5,663.7416697508023" fill="#B8646B"/>
+<polyline points="605,385 605,600" fill="none" stroke="#B8646B" stroke-width="3"/>
+<polygon points="605,600 598.5,588.7416697508023 611.5,588.7416697508023" fill="#B8646B"/>
+<rect x="866.0" y="567" width="298.0" height="40" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1015" y="590.5" fill="#AA515A" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="middle">Негізделген қабылдамау</text>
+<rect x="570" y="675" width="460" height="120" rx="18" fill="#FDEDEF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="571" y="676" width="7" height="118" rx="3" fill="#B8646B" stroke="#B8646B" stroke-width="1"/>
+<text x="594" y="717.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Қабылданбады</text>
+<text x="594" y="759.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">rejected — себеп міндетті</text>
+<rect x="75" y="850" width="695" height="130" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="76" y="851" width="7" height="128" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="99" y="890.96" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start">Мақұлдау алдындағы шарттар</text>
+<text x="99" y="934.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Құжаттар толық және тексеру сақталған.</text>
+<text x="99" y="969.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Айырма болса, оны өтеу жоспары келісілген.</text>
+<rect x="830" y="850" width="695" height="130" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="831" y="851" width="7" height="128" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="854" y="890.96" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start">Рәсімдеу шарты</text>
+<text x="854" y="934.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Бұйрық тек мақұлданған өтінішке жасалады.</text>
+<text x="854" y="969.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Бір өтінішке бір ғана бұйрық жобасы беріледі.</text>
+<rect x="471.25" y="437" width="657.5" height="42" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="800" y="462.14" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" text-anchor="middle">Студент тек «Жаңа» күйіндегі өтінішін өңдей алады.</text>
+<text x="60" y="1049.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Рөлдер және қолдану сценарийлері</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Рұқсаттар әр сұрауда сервер жағында тексеріледі</text>
+<polyline points="60,143 1540,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="95" y="190" width="620" height="140" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="96" y="191" width="7" height="138" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="119" y="235.88" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" text-anchor="start">Студент</text>
+<text x="119" y="276.96" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start">Өз деректері мен өз өтініштері</text>
+<rect x="885" y="190" width="620" height="140" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="886" y="191" width="7" height="138" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="909" y="235.88" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" text-anchor="start">Маман</text>
+<text x="909" y="276.96" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start">Жұмыс кеңсесінің барлық өтініштері</text>
+<rect x="95" y="390" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="96" y="391" width="7" height="123" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="119" y="430.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Жеке мәліметтерді толтыру</text>
+<text x="119" y="474.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Аты-жөні, студент коды, байланыс</text>
+<rect x="885" y="390" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="886" y="391" width="7" height="123" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="909" y="430.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Өтініштерді қарау</text>
+<text x="909" y="474.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Іздеу, сүзу және дашборд</text>
+<polyline points="405,330 405,390" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="405,390 398.5,378.7416697508023 411.5,378.7416697508023" fill="#2F968E"/>
+<polyline points="1195,330 1195,390" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1195,390 1188.5,378.7416697508023 1201.5,378.7416697508023" fill="#3979AC"/>
+<rect x="95" y="555" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="96" y="556" width="7" height="123" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="119" y="595.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Өтінішті тіркеу және өңдеу</text>
+<text x="119" y="639.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Тексеру басталғанға дейін түзету</text>
+<rect x="885" y="555" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="886" y="556" width="7" height="123" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="909" y="595.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Құжаттар мен кредиттерді тексеру</text>
+<text x="909" y="639.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Академиялық айырманы есептеу</text>
+<polyline points="405,515 405,555" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="405,555 398.5,543.7416697508023 411.5,543.7416697508023" fill="#2F968E"/>
+<polyline points="1195,515 1195,555" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1195,555 1188.5,543.7416697508023 1201.5,543.7416697508023" fill="#3979AC"/>
+<rect x="95" y="720" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="96" y="721" width="7" height="123" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="119" y="760.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Мәртебе мен нәтижені көру</text>
+<text x="119" y="804.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Өз өтініші, шешімі, бұйрық жобасы</text>
+<rect x="885" y="720" width="620" height="125" rx="18" fill="#FFFFFF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="886" y="721" width="7" height="123" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="909" y="760.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Шешім және бұйрық жобасы</text>
+<text x="909" y="804.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Мақұлдау, қабылдамау, рәсімдеу</text>
+<polyline points="405,680 405,720" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="405,720 398.5,708.7416697508023 411.5,708.7416697508023" fill="#2F968E"/>
+<polyline points="1195,680 1195,720" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1195,720 1188.5,708.7416697508023 1201.5,708.7416697508023" fill="#3979AC"/>
+<rect x="95" y="930" width="1410" height="100" rx="18" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="96" y="931" width="7" height="98" rx="3" fill="#B78D37" stroke="#B78D37" stroke-width="1"/>
+<text x="119" y="970.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Рөлді тағайындау</text>
+<text x="119" y="1014.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Жаңа пайдаланушы — студент. Маман кабинеті бір реттік серверлік кодпен белсендіріледі.</text>
+<text x="60" y="1089.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Жобаны орналастыру сызбасы</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">GitHub-та код пен құжаттар, ал онлайн сервисте ортақ жұмыс деректері сақталады</text>
+<polyline points="60,143 1540,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="70" y="200" width="600" height="200" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="71" y="201" width="7" height="198" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="94" y="243.42" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" text-anchor="start">GitHub репозиторийі</text>
+<text x="94" y="285.32" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Веб және сервер коды, тесттер</text>
+<text x="94" y="321.71999999999997" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Архитектура, сызбалар, Word есебі</text>
+<text x="94" y="358.12" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">legacy/ — бұрынғы C# және SQL жоба</text>
+<rect x="930" y="200" width="600" height="200" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="931" y="201" width="7" height="198" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="954" y="243.42" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" text-anchor="start">Тексеру және құрастыру</text>
+<text x="954" y="285.32" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Автоматты тесттер</text>
+<text x="954" y="321.71999999999997" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Веб-ресурстарды Worker-ге жинау</text>
+<text x="954" y="358.12" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">SQL миграциялары</text>
+<polyline points="670,300 930,300" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="930,300 918.7416697508023,306.5 918.7416697508023,293.5" fill="#3979AC"/>
+<rect x="717.25" y="252" width="165.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="800" y="274.68" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Бастапқы код</text>
+<polyline points="1230,400 1230,485 800,485 800,560" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="800,560 793.5,548.7416697508023 806.5,548.7416697508023" fill="#3979AC"/>
+<rect x="682.75" y="452" width="234.5" height="40" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="800" y="475.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="middle">Нұсқаны жариялау</text>
+<rect x="395" y="560" width="810" height="170" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="396" y="561" width="7" height="168" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="419" y="605.06" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="33" font-weight="700" text-anchor="start">Sites орналастыру ортасы</text>
+<text x="419" y="646.96" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start">HTTPS мекенжайы + ChatGPT арқылы кіру</text>
+<text x="419" y="686.1600000000001" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" text-anchor="start">Cloudflare Worker: API және веб-интерфейс</text>
+<rect x="75" y="865" width="550" height="155" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="76" y="866" width="7" height="153" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="99" y="907.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">Android / ноутбук</text>
+<text x="99" y="950.32" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Ортақ сілтемені браузерде ашу</text>
+<text x="99" y="986.72" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Пайдаланушының жеке кабинеті</text>
+<rect x="975" y="865" width="550" height="155" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="976" y="866" width="7" height="153" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="999" y="907.6" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" text-anchor="start">D1 деректер қоры</text>
+<text x="999" y="950.32" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Сайтқа бекітілген тұрақты база</text>
+<text x="999" y="986.72" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Құрылғылар арасында ортақ</text>
+<polyline points="350,865 350,795 600,795 600,730" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="600,730 606.5,741.2583302491977 593.5,741.2583302491977" fill="#3979AC"/>
+<rect x="265.0" y="757" width="170.0" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="350" y="779.68" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">HTTPS сұрауы</text>
+<polyline points="1000,730 1000,795 1250,795 1250,865" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="1250,865 1243.5,853.7416697508023 1256.5,853.7416697508023" fill="#2F968E"/>
+<rect x="1181.75" y="757" width="136.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1250" y="779.68" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">DB binding</text>
+<text x="800" y="1092.14" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="400" text-anchor="middle">GitHub Pages серверлік API мен D1 базасын орындамайды.</text>
+<text x="60" y="1149.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

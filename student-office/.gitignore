@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.local/
+.sites/
+.tmp/
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.tar.gz
+.env
+tools/export-chunk.mjs
+legacy/bin/
+legacy/logs/
+legacy/backups/
+legacy/.test/

@@ -1,0 +1,16 @@
+sequenceDiagram
+      actor S as Студент (Android)
+      participant API as Worker API
+      participant DB as Ортақ D1
+      actor M as Маман (ноутбук)
+      S->>API: application.create
+      API->>API: Identity + иелік + өрістерді тексеру
+      API->>DB: Өтініш + аудит (batch транзакция)
+      DB-->>API: Сәтті сақталды
+      API-->>S: Өтініш ID-і
+      loop 15 секунд сайын
+        M->>API: snapshot
+        API->>DB: Рөлге сәйкес деректерді оқу
+        DB-->>API: Өтініштер, мәртебелер, бұйрықтар
+        API-->>M: Дашбордты жаңарту
+      end

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1400" viewBox="0 0 1600 1400"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Сұрауды қорғау және қатар өзгерістер</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Рұқсат тексерісі мен нұсқа шарты деректің бөтен не ескі сұраумен өзгеруін шектейді</text>
+<polyline points="60,143 1540,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="500" y="180" width="600" height="100" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="501" y="181" width="7" height="98" rx="3" fill="#3979AC" stroke="#3979AC" stroke-width="1"/>
+<text x="524" y="221.78" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" text-anchor="start">API сұрауы</text>
+<text x="524" y="264.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Пайдаланушы, әрекет, жазба нұсқасы</text>
+<polyline points="800,280 800,320" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="800,320 793.5,308.7416697508023 806.5,308.7416697508023" fill="#3979AC"/>
+<polygon points="800.0,320 1030,397.5 800.0,475 570,397.5" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="800.0" y="383.64" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Тұлға</text>
+<text x="800.0" y="420.09" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">анықталған ба?</text>
+<rect x="1175" y="340" width="340" height="100" rx="18" fill="#FDEDEF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1176" y="341" width="7" height="98" rx="3" fill="#B8646B" stroke="#B8646B" stroke-width="1"/>
+<text x="1199" y="380.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">401 жауабы</text>
+<text x="1199" y="423.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Жүйеге кіру қажет</text>
+<polyline points="1030,397 1175,397" fill="none" stroke="#B8646B" stroke-width="3"/>
+<polygon points="1175,397 1163.7416697508022,403.5 1163.7416697508022,390.5" fill="#B8646B"/>
+<rect x="1074.0" y="357" width="62.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1105" y="378.04" fill="#B8646B" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Жоқ</text>
+<polyline points="800,475 800,525" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="800,525 793.5,513.7416697508023 806.5,513.7416697508023" fill="#2F968E"/>
+<rect x="817.0" y="481" width="46.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="840" y="502.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Иә</text>
+<polygon points="800.0,525 1030,602.5 800.0,680 570,602.5" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="800.0" y="588.64" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Рөл мен иелік</text>
+<text x="800.0" y="625.09" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">рұқсат бере ме?</text>
+<rect x="1175" y="550" width="340" height="100" rx="18" fill="#FDEDEF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1176" y="551" width="7" height="98" rx="3" fill="#B8646B" stroke="#B8646B" stroke-width="1"/>
+<text x="1199" y="590.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">403 жауабы</text>
+<text x="1199" y="633.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Қолжетімділік жоқ</text>
+<polyline points="1030,602 1175,602" fill="none" stroke="#B8646B" stroke-width="3"/>
+<polygon points="1175,602 1163.7416697508022,608.5 1163.7416697508022,595.5" fill="#B8646B"/>
+<rect x="1074.0" y="562" width="62.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1105" y="583.04" fill="#B8646B" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Жоқ</text>
+<polyline points="800,680 800,730" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="800,730 793.5,718.7416697508023 806.5,718.7416697508023" fill="#2F968E"/>
+<rect x="817.0" y="687" width="46.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="840" y="708.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Иә</text>
+<polygon points="800.0,730 1030,807.5 800.0,885 570,807.5" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<text x="800.0" y="793.64" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Жазба нұсқасы</text>
+<text x="800.0" y="830.09" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">сәйкес келе ме?</text>
+<rect x="1175" y="755" width="340" height="145" rx="18" fill="#FFF4DF" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="1176" y="756" width="7" height="143" rx="3" fill="#B78D37" stroke="#B78D37" stroke-width="1"/>
+<text x="1199" y="795.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">409 жауабы</text>
+<text x="1199" y="838.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Бетті жаңартып,</text>
+<text x="1199" y="872.28" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">жазбаны қайта ашу</text>
+<polyline points="1030,807 1175,807" fill="none" stroke="#B78D37" stroke-width="3"/>
+<polygon points="1175,807 1163.7416697508022,813.5 1163.7416697508022,800.5" fill="#B78D37"/>
+<rect x="1074.0" y="767" width="62.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1105" y="788.04" fill="#B78D37" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Жоқ</text>
+<polyline points="800,885 800,940" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="800,940 793.5,928.7416697508023 806.5,928.7416697508023" fill="#2F968E"/>
+<rect x="817.0" y="895" width="46.0" height="37" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="840" y="916.04" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Иә</text>
+<rect x="355" y="940" width="890" height="190" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="356" y="941" width="7" height="188" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="379" y="981.78" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" text-anchor="start">D1.batch() — бір транзакция</text>
+<text x="379" y="1025.32" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">UPDATE: WHERE id = ? AND version = ?</text>
+<text x="379" y="1061.72" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Нұсқаны арттыру; тексеру немесе бұйрықты сақтау</text>
+<text x="379" y="1098.12" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" text-anchor="start">Сол өзгерістің аудит оқиғасын тіркеу</text>
+<rect x="60" y="720" width="390" height="170" rx="18" fill="#F6F9FC" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="61" y="721" width="7" height="168" rx="3" fill="#60788F" stroke="#60788F" stroke-width="1"/>
+<text x="84" y="760.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start">Атомарлық шарт</text>
+<text x="84" y="803.68" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Басқа сұрау озып кетсе,</text>
+<text x="84" y="837.28" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">UPDATE 0 жол өзгертеді.</text>
+<text x="84" y="870.88" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="start">Оқиға да жазылмайды.</text>
+<polyline points="450,850 490,850 490,920 420,920 420,940" fill="none" stroke="#60788F" stroke-width="2" stroke-dasharray="9 7"/>
+<polyline points="800,1130 800,1185" fill="none" stroke="#2F968E" stroke-width="3"/>
+<polygon points="800,1185 793.5,1173.7416697508022 806.5,1173.7416697508022" fill="#2F968E"/>
+<rect x="500" y="1185" width="600" height="105" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<rect x="501" y="1186" width="7" height="103" rx="3" fill="#2F968E" stroke="#2F968E" stroke-width="1"/>
+<text x="524" y="1226.78" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" text-anchor="start">200 жауабы</text>
+<text x="524" y="1269.5" fill="#263E59" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Сақталған жазбаның жаңа нұсқасы</text>
+<text x="60" y="1369.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

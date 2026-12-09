@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1250" viewBox="0 0 1760 1250"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="69.44" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" text-anchor="start">Телефон мен ноутбуктің синхрондалуы</text>
+<text x="60" y="117.5" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" text-anchor="start">Жазу жауабы деректер серверде сақталғаннан кейін қайтарылады</text>
+<polyline points="60,143 1700,143" fill="none" stroke="#DDE8F2" stroke-width="2"/>
+<rect x="65" y="180" width="350" height="100" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<text x="240" y="218.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Студент</text>
+<text x="240" y="254.58999999999997" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Android браузері</text>
+<polyline points="240,280 240,1150" fill="none" stroke="#B8CCDF" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="490" y="180" width="350" height="100" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<text x="665" y="218.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Worker API</text>
+<text x="665" y="254.58999999999997" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Рұқсат және тексеру</text>
+<polyline points="665,280 665,1150" fill="none" stroke="#B8CCDF" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="915" y="180" width="350" height="100" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<text x="1090" y="218.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">D1 базасы</text>
+<text x="1090" y="254.58999999999997" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Ортақ деректер</text>
+<polyline points="1090,280 1090,1150" fill="none" stroke="#B8CCDF" stroke-width="2" stroke-dasharray="9 7"/>
+<rect x="1340" y="180" width="350" height="100" rx="18" fill="#EDF4FB" stroke="#B8CCDF" stroke-width="2"/>
+<text x="1515" y="218.14" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Маман</text>
+<text x="1515" y="254.58999999999997" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Ноутбук браузері</text>
+<polyline points="1515,280 1515,1150" fill="none" stroke="#B8CCDF" stroke-width="2" stroke-dasharray="9 7"/>
+<polyline points="240,360 665,360" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="665,360 653.7416697508023,366.5 653.7416697508023,353.5" fill="#3979AC"/>
+<rect x="357.75" y="312" width="189.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="452.5" y="334.68" fill="#3979AC" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Өтінішті жіберу</text>
+<rect x="530" y="395" width="270" height="72" rx="18" fill="#EAF7F2" stroke="#B8CCDF" stroke-width="2"/>
+<text x="665" y="433.68" fill="#173E68" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Иелік пен өрістер</text>
+<polyline points="665,520 1090,520" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1090,520 1078.7416697508022,526.5 1078.7416697508022,513.5" fill="#3979AC"/>
+<rect x="745.0" y="472" width="265.0" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="877.5" y="494.68" fill="#3979AC" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Өтініш + аудит: batch()</text>
+<polyline points="1090,610 665,610" fill="none" stroke="#2F968E" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="665,610 676.2583302491977,603.5 676.2583302491977,616.5" fill="#2F968E"/>
+<rect x="738.25" y="562" width="278.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="877.5" y="584.68" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Транзакция орындалды</text>
+<polyline points="665,700 240,700" fill="none" stroke="#2F968E" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="240,700 251.2583302491977,693.5 251.2583302491977,706.5" fill="#2F968E"/>
+<rect x="363.5" y="652" width="178.0" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="452.5" y="674.68" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Сәтті сақталды</text>
+<polyline points="1515,820 665,820" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="665,820 676.2583302491977,813.5 676.2583302491977,826.5" fill="#3979AC"/>
+<rect x="941.25" y="772" width="297.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1090.0" y="794.68" fill="#3979AC" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">15 секунд сайын жаңарту</text>
+<polyline points="665,915 1090,915" fill="none" stroke="#3979AC" stroke-width="3"/>
+<polygon points="1090,915 1078.7416697508022,921.5 1078.7416697508022,908.5" fill="#3979AC"/>
+<rect x="730.75" y="867" width="293.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="877.5" y="889.68" fill="#3979AC" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Рөлге сай деректерді оқу</text>
+<polyline points="1090,1000 665,1000" fill="none" stroke="#2F968E" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="665,1000 676.2583302491977,993.5 676.2583302491977,1006.5" fill="#2F968E"/>
+<rect x="719.75" y="952" width="315.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="877.5" y="974.68" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Өтініштер мен мәртебелер</text>
+<polyline points="665,1090 1515,1090" fill="none" stroke="#2F968E" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="1515,1090 1503.7416697508022,1096.5 1503.7416697508022,1083.5" fill="#2F968E"/>
+<rect x="948.25" y="1042" width="283.5" height="39" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1090.0" y="1064.68" fill="#2F968E" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" text-anchor="middle">Дашбордқа жаңа өтініш</text>
+<text x="60" y="1219.22" fill="#60788F" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start">Qadam · Студенттерді ауыстыру және қайта қабылдау АЖО</text>
+</svg>

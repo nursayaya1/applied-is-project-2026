@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#315ee7"><title>Qadam — студенттер АЖО</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/applications.css"><script src="/applications.js" defer></script><script src="/app.js" defer></script></head>
+<body class="auth-mode">
+ <div id="auth-root"><div class="loading"><span class="spinner"></span> Жүктелуде…</div></div>
+ <aside class="sidebar" id="sidebar">
+  <a class="brand" href="#overview" aria-label="Qadam басты бет"><span class="brand-symbol">q</span><span>qadam<span class="brand-caption">СТУДЕНТТЕР КЕҢСЕСІ</span></span></a>
+  <div class="workspace"><span class="workspace-icon">А</span><div><b>Академиялық кеңсе</b><small>Маманның жұмыс орны</small></div><span class="online-dot"></span></div>
+  <div class="nav-label">ЖҰМЫС КЕҢІСТІГІ</div><nav id="nav" aria-label="Негізгі мәзір"></nav>
+  <div class="sidebar-bottom"><button class="help-button" data-action="help"><span>?</span> Жоба туралы <span class="arrow">↗</span></button><div class="sidebar-version">Студенттерді ауыстыру АЖО <b>v0.8</b></div></div>
+ </aside>
+ <div class="main-shell">
+  <header class="topbar"><div class="breadcrumb"><button class="icon-button mobile-menu" data-action="menu" aria-label="Мәзірді ашу">☰</button><span>Академиялық кеңсе</span><span class="slash">/</span><b id="breadcrumb">Басты бет</b></div><div class="topbar-right"><button class="icon-button" data-action="refresh" aria-label="Деректерді жаңарту" title="Деректерді жаңарту">↻</button><span class="topbar-divider"></span><span class="profile-avatar" id="profile-avatar">М</span><div class="profile"><b id="profile-name">Маман</b><small id="profile-login"></small></div><button class="btn btn-secondary logout-button" data-action="logout">Шығу</button></div></header>
+  <main id="content" tabindex="-1"></main>
+  <footer class="footer"><span>Студенттерді ауыстыру және қайта қалпына келтіру жөніндегі маманның АЖО</span><span id="mode"></span></footer>
+ </div>
+ <div id="overlay-root"></div><div id="toast" role="status" aria-live="polite"></div><div id="print-root"></div>
+</body></html>

@@ -1,0 +1,6 @@
+flowchart TD
+      G["GitHub: код, тесттер, docs, Word, legacy/"] --> B["Тесттеу және Worker құрастыру"]
+      B --> H["Sites: HTTPS + ChatGPT identity + Worker"]
+      C["Android / ноутбук браузері"] -->|HTTPS| H
+      H -->|DB binding| DB[("Тұрақты D1 базасы")]
+      G -.-> L["legacy/: C# Windows Forms + SQL Server, бөлек жергілікті нұсқа"]

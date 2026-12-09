@@ -1,0 +1,13 @@
+import {createServer} from 'node:http';import {readFileSync,existsSync,mkdirSync} from 'node:fs';import {join,resolve} from 'node:path';
+import {createDatabase} from './database.mjs';import {handle} from '../worker.mjs';
+const root=resolve(import.meta.dirname,'..');mkdirSync(join(root,'.local'),{recursive:true});const file=join(root,'.local/qadam.db'),fresh=!existsSync(file),DB=createDatabase(file);if(fresh)DB.sqlite.exec(readFileSync(join(root,'drizzle/0000_student_office.sql'),'utf8'));
+const env={DB,SETUP_KEY:'local-development-only'},port=Number(process.env.PORT||4175),assets={};
+for(const name of ['index.html','styles.css','app.js','assets/favicon.svg','manifest.webmanifest']){try{assets['/'+name]={body:readFileSync(join(root,'web',name),'utf8'),type:name.endsWith('.css')?'text/css; charset=utf-8':name.endsWith('.js')?'text/javascript; charset=utf-8':name.endsWith('.svg')?'image/svg+xml':name.endsWith('.webmanifest')?'application/manifest+json':'text/html; charset=utf-8'};}catch{}}
+const server=createServer(async(req,res)=>{
+ if(req.url==='/dev/student'||req.url==='/dev/staff'){res.writeHead(302,{'Set-Cookie':'dev_role='+req.url.slice(5)+'; Path=/; SameSite=Strict','Location':'/'});res.end();return;}
+ const role=(req.headers.cookie||'').includes('dev_role=student')?'student':'staff',headers=new Headers(req.headers);for(const h of [...headers.keys()])if(h.startsWith('oai-'))headers.delete(h);
+ headers.set('oai-authenticated-user-id','local-'+role);headers.set('oai-authenticated-user-email',role+'@example.test');headers.set('oai-authenticated-user-full-name',encodeURIComponent(role==='staff'?'Жұматай Нұрсая':'Әбдірахман Аружан'));headers.set('oai-authenticated-user-full-name-encoding','percent-encoded-utf-8');
+ if(role==='staff')DB.sqlite.prepare("INSERT OR IGNORE INTO users(id,email,name,role,created_at) VALUES('local-staff','staff@example.test','Жұматай Нұрсая','staff',?)").run(new Date().toISOString());
+ let body;try{if(!['GET','HEAD'].includes(req.method)){const chunks=[];let bytes=0;for await(const chunk of req){bytes+=chunk.length;if(bytes>65536){res.writeHead(413);res.end();return;}chunks.push(chunk);}body=Buffer.concat(chunks);}
+ const request=new Request('http://127.0.0.1:'+port+req.url,{method:req.method,headers,body}),response=await handle(request,env,assets);res.writeHead(response.status,Object.fromEntries(response.headers));res.end(Buffer.from(await response.arrayBuffer()));}catch(e){console.error(e);res.writeHead(500);res.end('Development server error');}
+});server.listen(port,'127.0.0.1',()=>console.log('Local: http://127.0.0.1:'+port+' (development only; /dev/student or /dev/staff)'));

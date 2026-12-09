@@ -1,0 +1,5 @@
+{
+  "server": ".\\SQLEXPRESS",
+  "database": "StudentTransferDB",
+  "demo": false
+}

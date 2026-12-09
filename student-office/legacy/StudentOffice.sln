@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentOffice.Desktop", "src\StudentOffice.Desktop.csproj", "{61D4ED7F-E1CC-4E29-95B3-4819D830B102}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentOffice.Core", "src\StudentOffice.Core.csproj", "{61D4ED7F-E1CC-4E29-95B3-4819D830B101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentOffice.Api", "src\StudentOffice.Api.csproj", "{61D4ED7F-E1CC-4E29-95B3-4819D830B103}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B101}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B101}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B101}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B101}.Release|Any CPU.Build.0 = Release|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B102}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B102}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B102}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B102}.Release|Any CPU.Build.0 = Release|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B103}.Debug|Any CPU.ActiveCfg = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B103}.Debug|Any CPU.Build.0 = Debug|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B103}.Release|Any CPU.ActiveCfg = Release|AnyCPU
+  {61D4ED7F-E1CC-4E29-95B3-4819D830B103}.Release|Any CPU.Build.0 = Release|AnyCPU
+ EndGlobalSection
+EndGlobal
